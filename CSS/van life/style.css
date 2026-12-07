@@ -1,0 +1,66 @@
+body{
+    display: flex;
+    justify-content: center;
+    
+}
+
+#container1{
+    width: 550px;
+    height: auto;
+    background-color: rgb(251, 245, 210) ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+
+#container2{
+    width: 498px;
+    height: auto;
+
+    
+    
+}
+
+#van-image{
+    width: 498px;
+    height: 490px;
+}
+#btn1{
+    background-color: #E17654;
+    width: 85px;
+    height: 34px;
+    border-radius: 5px;
+    color: white;
+    border: none;
+}
+#rent-btn{
+    background-color: #FF8C38;
+    color: #FFFFFF;
+    width: 493px;
+    height: 50px;
+    border-radius: 3px;
+    margin-bottom: 40px;
+    border: none;
+
+}
+#foot1{
+    width: 547px;
+    height: 75px;
+    background-color: #252525;
+    color: #AAAAAA;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    text-align: center;
+    display: flex;
+    
+
+
+
+}
+ #price{
+    font-weight: lighter;
+
+}

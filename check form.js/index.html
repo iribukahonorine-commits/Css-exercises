@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="
+    style.css
+    ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+  
+
+<body>
+    <input type="text" id="name" minlength="3" required>
+
+    <button onclick="check()">Send</button>
+    <h1 id="result"></h1>
+
+    <script>
+        function check(){
+            var input=document.getElementById("name");
+            var myName = input.value;
+
+            if (input.checkValidity()) {
+
+                document.getElementById("result").innerHTML=" hi " + myName.toUpperCase() +"!";
+                
+            }
+            else{
+                alert(input.validationMessage);
+            }
+        }
+    </script>
+    
+</body>
+</html>

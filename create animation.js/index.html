@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="style.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+    <button onclick="moveball()">click here</button>
+    <h1>Moving ball animation</h1>
+    <div id="container1">
+        <div  id="ball">
+            
+        </div>
+    </div>
+    <script>
+        var ball=document.getElementById("ball");
+        var  position=0;
+        function moveball (){
+            if(position<500){
+                
+            
+            position = position+5;
+            ball.style.left=position+"px";}
+
+           setTimeout(moveball,20);
+        }
+       
+    </script>
+    
+</body>
+</html>
